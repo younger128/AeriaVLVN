@@ -17915,7 +17915,7 @@
     <paper id="1228">
       <title>Watching the Watchers: Exposing Gender Disparities in Machine Translation Quality Estimation</title>
       <author id="emmanouil-zaranis" orcid="0000-0002-7084-9590"><first>Emmanouil</first><last>Zaranis</last><affiliation>Instituto Superior Técnico</affiliation></author>
-      <author><first>Giuseppe</first><last>Attanasio</last><affiliation>Instituto de Telecomunicações</affiliation></author>
+      <author id="giuseppe-attanasio"><first>Giuseppe</first><last>Attanasio</last><affiliation>Instituto de Telecomunicações</affiliation></author>
       <author><first>Sweta</first><last>Agrawal</last><affiliation>Google</affiliation></author>
       <author id="andre-f-t-martins"><first>Andre</first><last>Martins</last><affiliation>Instituto Superior Técnico and Unbabel</affiliation></author>
       <pages>25261-25284</pages>
@@ -21275,7 +21275,7 @@
       <author><first>Ke</first><last>Hu</last><affiliation>NVIDIA</affiliation></author>
       <author><first>Zhehuai</first><last>Chen</last></author>
       <author id="shinji-watanabe" orcid="0000-0002-5970-8631"><first>Shinji</first><last>Watanabe</last><affiliation>Carnegie Mellon University</affiliation></author>
-      <author><first>Fei</first><last>Cheng</last><affiliation>Kyoto University</affiliation></author>
+      <author id="fei-cheng"><first>Fei</first><last>Cheng</last><affiliation>Kyoto University</affiliation></author>
       <author id="chenhui-chu" orcid="0000-0001-9848-6384"><first>Chenhui</first><last>Chu</last><affiliation>Kyoto University</affiliation></author>
       <author id="sadao-kurohashi" orcid="0000-0001-5398-8399"><first>Sadao</first><last>Kurohashi</last><affiliation>National Institute of Informatics (NII) and Kyoto University</affiliation></author>
       <pages>30381-30398</pages>
@@ -24348,7 +24348,7 @@
       <author id="matteo-negri" orcid="0000-0002-8811-4330"><first>Matteo</first><last>Negri</last><affiliation>Fondazione Bruno Kessler</affiliation></author>
       <author id="luisa-bentivogli" orcid="0000-0001-7480-2231"><first>Luisa</first><last>Bentivogli</last><affiliation>Fondazione Bruno Kessler</affiliation></author>
       <author id="andre-f-t-martins"><first>Andre</first><last>Martins</last><affiliation>Instituto Superior Técnico and Unbabel</affiliation></author>
-      <author><first>Giuseppe</first><last>Attanasio</last><affiliation>Instituto de Telecomunicações</affiliation></author>
+      <author id="giuseppe-attanasio"><first>Giuseppe</first><last>Attanasio</last><affiliation>Instituto de Telecomunicações</affiliation></author>
       <pages>1005-1019</pages>
       <abstract>Recent studies on interpreting the hidden states of speech models have shown their ability to capture speaker-specific features, including gender. Does this finding also hold for speech translation (ST) models? If so, what are the implications for the speaker’s gender assignment in translation? We address these questions from an interpretability perspective, using probing methods to assess gender encoding across diverse ST models. Results on three language directions (English <tex-math>\rightarrow</tex-math> French/Italian/Spanish) indicate that while traditional encoder-decoder models capture gender information, newer architectures—integrating a speech encoder with a machine translation system via adapters—do not. We also demonstrate that low gender encoding capabilities result in systems’ tendency toward a masculine default, a translation bias that is more pronounced in newer architectures.</abstract>
       <url hash="d7aba1b2">2025.acl-short.78</url>
@@ -28020,7 +28020,7 @@
       <author><first>Karthik Pandia D</first><last>S</last></author>
       <author><first>Shankar</first><last>Venkatesan</last><affiliation>NA</affiliation></author>
       <author id="jeena-j-prakash" orcid="0000-0003-2809-7273"><first>Jeena J</first><last>Prakash</last></author>
-      <author><first>Shashi</first><last>Kumar</last><affiliation>EPFL - EPF Lausanne</affiliation></author>
+      <author id="shashi-kumar"><first>Shashi</first><last>Kumar</last><affiliation>EPFL - EPF Lausanne</affiliation></author>
       <author><first>Malolan</first><last>Chetlur</last><affiliation>NA</affiliation></author>
       <author id="andreas-stolcke" orcid="0000-0002-9925-905X"><first>Andreas</first><last>Stolcke</last><affiliation>Uniphore Technologies</affiliation></author>
       <pages>1254-1262</pages>

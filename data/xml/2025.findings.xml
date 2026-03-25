@@ -2619,7 +2619,7 @@
       <author><first>Hwiyeol</first><last>Jo</last></author>
       <author><first>Taiwoo</first><last>Park</last></author>
       <author><first>Hyunwoo</first><last>Lee</last></author>
-      <author><first>Nayoung</first><last>Choi</last></author>
+      <author id="nayoung-choi"><first>Nayoung</first><last>Choi</last></author>
       <author><first>Changbong</first><last>Kim</last></author>
       <author><first>Ohjoon</first><last>Kwon</last></author>
       <author><first>Donghyeon</first><last>Jeon</last></author>
@@ -25334,7 +25334,7 @@
       <title>What Language Do Non-<fixed-case>E</fixed-case>nglish-Centric Large Language Models Think in?</title>
       <author><first>Chengzhi</first><last>Zhong</last><affiliation>Kyoto University</affiliation></author>
       <author><first>Qianying</first><last>Liu</last></author>
-      <author><first>Fei</first><last>Cheng</last><affiliation>Kyoto University</affiliation></author>
+      <author id="fei-cheng"><first>Fei</first><last>Cheng</last><affiliation>Kyoto University</affiliation></author>
       <author id="junfeng-jiang" orcid="0000-0002-3680-2465"><first>Junfeng</first><last>Jiang</last><affiliation>NII, Tokyo Institute of Technology</affiliation></author>
       <author><first>Zhen</first><last>Wan</last></author>
       <author id="chenhui-chu" orcid="0000-0001-9848-6384"><first>Chenhui</first><last>Chu</last><affiliation>Kyoto University</affiliation></author>
@@ -25403,7 +25403,7 @@
       <title>7 Points to <fixed-case>T</fixed-case>singhua but 10 Points to ? Assessing Large Language Models in Agentic Multilingual National Bias</title>
       <author><first>Qianying</first><last>Liu</last></author>
       <author><first>Katrina Qiyao</first><last>Wang</last><affiliation>University of Wisconsin - Madison</affiliation></author>
-      <author><first>Fei</first><last>Cheng</last><affiliation>Kyoto University</affiliation></author>
+      <author id="fei-cheng"><first>Fei</first><last>Cheng</last><affiliation>Kyoto University</affiliation></author>
       <author id="sadao-kurohashi" orcid="0000-0001-5398-8399"><first>Sadao</first><last>Kurohashi</last><affiliation>National Institute of Informatics (NII) and Kyoto University</affiliation></author>
       <pages>26430-26442</pages>
       <abstract>Large Language Models have garnered significant attention for their capabilities in multilingual natural language processing, while studies on risks associated with cross biases are limited to immediate context preferences. Cross-language disparities in reasoning-based recommendations remain largely unexplored, with a lack of even descriptive analysis. This study is the first to address this gap. We test LLM’s applicability and capability in providing personalized advice across three key scenarios: university applications, travel, and relocation.We investigate multilingual bias in state-of-the-art LLMs by analyzing their responses to decision-making tasks across multiple languages. We quantify bias in model-generated scores and assess the impact of demographic factors and reasoning strategies (e.g., Chain-of-Thought prompting) on bias patterns. Our findings reveal significant biases in both the scores and the reasoning structure of non-English languages. We also draw future implications for improving multilingual alignment in AI systems.</abstract>
@@ -30100,7 +30100,7 @@
     </paper>
     <paper id="286">
       <title>What Media Frames Reveal About Stance: A Dataset and Study about Memes in Climate Change Discourse</title>
-      <author><first>Shijia</first><last>Zhou</last><affiliation>Ludwig-Maximilians-Universität München</affiliation></author>
+      <author id="shijia-zhou"><first>Shijia</first><last>Zhou</last><affiliation>Ludwig-Maximilians-Universität München</affiliation></author>
       <author><first>Siyao</first><last>Peng</last><affiliation>Ludwig-Maximilians-Universität München</affiliation></author>
       <author id="simon-m-luebke" orcid="0000-0003-3398-6649"><first>Simon M.</first><last>Luebke</last><affiliation>Ludwig-Maximilians-Universität München</affiliation></author>
       <author><first>Jörg</first><last>Haßler</last><affiliation>Ludwig-Maximilians-Universität München</affiliation></author>
@@ -34126,7 +34126,7 @@
     <paper id="563">
       <title><fixed-case>CAPE</fixed-case>: Context-Aware Personality Evaluation Framework for Large Language Models</title>
       <author><first>Jivnesh</first><last>Sandhan</last></author>
-      <author><first>Fei</first><last>Cheng</last><affiliation>Kyoto University</affiliation></author>
+      <author id="fei-cheng"><first>Fei</first><last>Cheng</last><affiliation>Kyoto University</affiliation></author>
       <author id="tushar-sandhan" orcid="0009-0004-1138-4756"><first>Tushar</first><last>Sandhan</last><affiliation>Indian Institute of Technology Kanpur</affiliation></author>
       <author id="yugo-murawaki" orcid="0000-0002-0863-1507"><first>Yugo</first><last>Murawaki</last><affiliation>Kyoto University</affiliation></author>
       <pages>10648-10662</pages>
@@ -34864,7 +34864,7 @@
       <title>Leveraging High-Resource <fixed-case>E</fixed-case>nglish Corpora for Cross-lingual Domain Adaptation in Low-Resource <fixed-case>J</fixed-case>apanese Medicine via Continued Pre-training</title>
       <author><first>Kazuma</first><last>Kobayashi</last><affiliation>NII, Tokyo Institute of Technology and National Cancer Center Research Institute</affiliation></author>
       <author><first>Zhen</first><last>Wan</last></author>
-      <author><first>Fei</first><last>Cheng</last><affiliation>Kyoto University</affiliation></author>
+      <author id="fei-cheng"><first>Fei</first><last>Cheng</last><affiliation>Kyoto University</affiliation></author>
       <author><first>Yuma</first><last>Tsuta</last></author>
       <author id="xin-zhao"><first>Xin</first><last>Zhao</last></author>
       <author id="junfeng-jiang" orcid="0000-0002-3680-2465"><first>Junfeng</first><last>Jiang</last><affiliation>NII, Tokyo Institute of Technology</affiliation></author>
@@ -39362,7 +39362,7 @@
     </paper>
     <paper id="919">
       <title><fixed-case>S</fixed-case>tand<fixed-case>U</fixed-case>p4<fixed-case>AI</fixed-case>: A New Multilingual Dataset for Humor Detection in Stand-up Comedy Videos</title>
-      <author><first>Valentin</first><last>Barriere</last><affiliation>Universidad de Chile</affiliation></author>
+      <author id="valentin-barriere"><first>Valentin</first><last>Barriere</last><affiliation>Universidad de Chile</affiliation></author>
       <author><first>Nahuel</first><last>Gomez</last></author>
       <author><first>Léo</first><last>Hemamou</last><affiliation>Sanofi</affiliation></author>
       <author id="sofia-callejas" orcid="0009-0000-9921-2764"><first>Sofia</first><last>Callejas</last><affiliation>INRIA</affiliation></author>
@@ -40575,7 +40575,7 @@
       <title>Glitter: A Multi-Sentence, Multi-Reference Benchmark for Gender-Fair <fixed-case>G</fixed-case>erman Machine Translation</title>
       <author id="a-pranav" orcid="0000-0001-8951-1517"><first>A</first><last>Pranav</last><affiliation>Universität Hamburg</affiliation></author>
       <author><first>Janiça</first><last>Hackenbuchner</last></author>
-      <author><first>Giuseppe</first><last>Attanasio</last><affiliation>Instituto de Telecomunicações</affiliation></author>
+      <author id="giuseppe-attanasio"><first>Giuseppe</first><last>Attanasio</last><affiliation>Instituto de Telecomunicações</affiliation></author>
       <author id="manuel-lardelli" orcid="0000-0002-8976-4108"><first>Manuel</first><last>Lardelli</last></author>
       <author><first>Anne</first><last>Lauscher</last><affiliation>Universität Hamburg</affiliation></author>
       <pages>18450-18477</pages>
@@ -44704,7 +44704,7 @@
     <paper id="1282">
       <title>Exploration-Driven Reinforcement Learning for Expert Routing Improvement in Mixture-of-Experts Language Models</title>
       <author id="gyunyeop-kim" orcid="0000-0002-9604-8134"><first>Gyunyeop</first><last>Kim</last><affiliation>Gachon University</affiliation></author>
-      <author><first>Sangwoo</first><last>Kang</last><affiliation>Gachon University</affiliation></author>
+      <author id="sangwoo-kang"><first>Sangwoo</first><last>Kang</last><affiliation>Gachon University</affiliation></author>
       <pages>23592-23605</pages>
       <abstract>The performance of MoE-based LLMs depends on the router’s ability to select suitable experts; however, the router is typically not explicitly supervised to acquire this routing ability. We propose Exploration-Driven Reinforcement Learning (ERL), which explicitly optimizes the router by exploration of alternative routing paths. For every input, ERL evaluates by (i) the original routing path and (ii) paths in which an <tex-math>\alpha</tex-math>-fraction of routing decisions is randomly perturbed, and treats their performance gap as an advantage signal in a reinforcement learning. Moreover, MoE-ERL<tex-math>_{wPL}</tex-math> mitigates the risk of performance collapse caused by routing reinforcement learning–induced expert over-specialization by intentionally enforcing overlap in experts’ knowledge. Without adding parameters or external reward models, our method improves summarization (SAMSum, XSUM), question answering (SQuAD), and language modeling (WikiText-2), and raises routing quality, delivering up to 8.9 × higher MRR than baselines over 100 perturbed routing paths. Code is available at our github.</abstract>
       <url hash="c4bdf2b6">2025.findings-emnlp.1282</url>
@@ -44761,7 +44761,7 @@
       <author id="juhyeong-kim" orcid="0009-0000-2996-5242"><first>Juhyeong</first><last>Kim</last></author>
       <author id="sangyeon-yu" orcid="0009-0000-2465-367X"><first>Sangyeon</first><last>Yu</last></author>
       <author id="gyunyeop-kim" orcid="0000-0002-9604-8134"><first>Gyunyeop</first><last>Kim</last><affiliation>Gachon University</affiliation></author>
-      <author><first>Sangwoo</first><last>Kang</last><affiliation>Gachon University</affiliation></author>
+      <author id="sangwoo-kang"><first>Sangwoo</first><last>Kang</last><affiliation>Gachon University</affiliation></author>
       <pages>23666-23673</pages>
       <abstract>Autoregressive decoding in large language models (LLMs) necessitates a full forward pass for each generated token, significantly increasing inference latency. To address this limitation, we propose Fractal-LLM, a lossless self-speculative decoding method that embeds a compressed model within selected decoder layers of the original model. Specifically, our approach generates multiple draft tokens in parallel by injecting compressed layers into selected decoder layers. These draft tokens are subsequently verified through a single forward pass of the original model, ensuring the final outputs exactly match those produced by the original model. Experimental results across diverse benchmarks—including GSM8K, XSUM, CNN/DailyMail, and HumanEval—demonstrate that our method achieves substantial inference speed-ups (up to 2.47×) compared to standard autoregressive decoding, without requiring any additional training.</abstract>
       <url hash="b8763a4d">2025.findings-emnlp.1286</url>
@@ -45029,7 +45029,7 @@
     </paper>
     <paper id="1304">
       <title>Runaway is Ashamed, But Helpful: On the Early-Exit Behavior of Large Language Model-based Agents in Embodied Environments</title>
-      <author><first>Qingyu</first><last>Lu</last></author>
+      <author id="qingyu-lu"><first>Qingyu</first><last>Lu</last></author>
       <author><first>Liang</first><last>Ding</last></author>
       <author id="siyi-cao" orcid="0000-0003-0062-7156"><first>Siyi</first><last>Cao</last></author>
       <author><first>Xuebo</first><last>Liu</last><affiliation>Harbin Institute of Technology, Shenzhen</affiliation></author>

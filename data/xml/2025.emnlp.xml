@@ -10403,7 +10403,7 @@
     <paper id="692">
       <title>Mind the Inclusivity Gap: Multilingual Gender-Neutral Translation Evaluation with m<fixed-case>G</fixed-case>e<fixed-case>NTE</fixed-case></title>
       <author id="beatrice-savoldi" orcid="0000-0002-3061-8317"><first>Beatrice</first><last>Savoldi</last></author>
-      <author><first>Giuseppe</first><last>Attanasio</last><affiliation>Instituto de Telecomunicações</affiliation></author>
+      <author id="giuseppe-attanasio"><first>Giuseppe</first><last>Attanasio</last><affiliation>Instituto de Telecomunicações</affiliation></author>
       <author><first>Eleonora</first><last>Cupin</last></author>
       <author id="eleni-gkovedarou" orcid="0009-0002-3172-1444"><first>Eleni</first><last>Gkovedarou</last><affiliation>Universiteit Gent</affiliation></author>
       <author><first>Janiça</first><last>Hackenbuchner</last></author>
@@ -19492,7 +19492,7 @@
       <title>Causal Tree Extraction from Medical Case Reports: A Novel Task for Experts-like Text Comprehension</title>
       <author><first>Sakiko</first><last>Yahata</last></author>
       <author><first>Zhen</first><last>Wan</last></author>
-      <author><first>Fei</first><last>Cheng</last><affiliation>Kyoto University</affiliation></author>
+      <author id="fei-cheng"><first>Fei</first><last>Cheng</last><affiliation>Kyoto University</affiliation></author>
       <author id="sadao-kurohashi" orcid="0000-0001-5398-8399"><first>Sadao</first><last>Kurohashi</last><affiliation>National Institute of Informatics (NII) and Kyoto University</affiliation></author>
       <author><first>Hisahiko</first><last>Sato</last><affiliation>precision</affiliation></author>
       <author><first>Ryozo</first><last>Nagai</last><affiliation>Jichi Medical School</affiliation></author>
@@ -21150,7 +21150,7 @@
       <title>Adapting Bias Evaluation to Domain Contexts using Generative Models</title>
       <author><first>Tamara</first><last>Quiroga</last></author>
       <author><first>Felipe</first><last>Bravo-Marquez</last><affiliation>Universidad de Chile</affiliation></author>
-      <author><first>Valentin</first><last>Barriere</last><affiliation>Universidad de Chile</affiliation></author>
+      <author id="valentin-barriere"><first>Valentin</first><last>Barriere</last><affiliation>Universidad de Chile</affiliation></author>
       <pages>28055-28066</pages>
       <abstract>Numerous datasets have been proposed to evaluate social bias in Natural Language Processing (NLP) systems. However, assessing bias within specific application domains remains challenging, as existing approaches often face limitations in scalability and fidelity across domains. In this work, we introduce a domain-adaptive framework that utilizes prompting with Large Language Models (LLMs) to automatically transform template-based bias datasets into domain-specific variants. We apply our method to two widely used benchmarks—<i>Equity Evaluation Corpus</i> (EEC) and <i>Identity Phrase Templates Test Set</i> (IPTTS)—adapting them to the Twitter and Wikipedia Talk data. Our results show that the adapted datasets yield bias estimates more closely aligned with real-world data. These findings highlight the potential of LLM-based prompting to enhance the realism and contextual relevance of bias evaluation in NLP systems.</abstract>
       <url hash="a212182a">2025.emnlp-main.1424</url>

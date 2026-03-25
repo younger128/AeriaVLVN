@@ -2606,7 +2606,7 @@
     <paper id="195">
       <title>Relation Extraction with Weighted Contrastive Pre-training on Distant Supervision</title>
       <author><first>Zhen</first><last>Wan</last><affiliation>Kyoto University</affiliation></author>
-      <author><first>Fei</first><last>Cheng</last><affiliation>Kyoto University</affiliation></author>
+      <author id="fei-cheng"><first>Fei</first><last>Cheng</last><affiliation>Kyoto University</affiliation></author>
       <author><first>Qianying</first><last>Liu</last><affiliation>Kyoto University</affiliation></author>
       <author><first>Zhuoyuan</first><last>Mao</last><affiliation>Kyoto University</affiliation></author>
       <author><first>Haiyue</first><last>Song</last><affiliation>Kyoto University</affiliation></author>
